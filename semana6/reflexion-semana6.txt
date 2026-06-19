@@ -1,0 +1,18 @@
+Es importante que las plataformas tecnológicas
+puedan recibir reportes o información de los
+ciudadanos de forma estructurada porque
+facilitan la organización y el procesamiento de
+los datos. Esto ayuda a atender las 
+necesidades de la comunidad de manera más 
+rápida y eficiente. Además, permite reducir 
+errores en la información recibida. El uso de 
+formatos como JSON facilita la comunicación 
+entre diferentes sistemas. También mejora la 
+transparencia y el seguimiento de las 
+solicitudes. Gracias a estas herramientas, 
+los ciudadanos pueden participar activamente 
+en la solución de problemas de su comunidad. 
+Esto fortalece la relación entre las 
+instituciones y la población. Así, se 
+contribuye a una mejor gestión de los 
+servicios y al bienestar de todos.
