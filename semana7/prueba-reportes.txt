@@ -1,0 +1,11 @@
+Al consultar la ruta GET /reportes, el servidor muestra la lista de reportes que han sido registrados mediante la ruta POST. Cada reporte contiene un identificador, el tipo y la descripción de la incidencia.
+
+Ejemplo de respuesta:
+
+[
+{
+"id": 1,
+"tipo": "Infraestructura",
+"descripcion": "Daño en alumbrado público"
+}
+]
